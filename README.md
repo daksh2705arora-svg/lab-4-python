@@ -122,3 +122,72 @@ Karan 55 50
 No Eligible Students
 Total Eligible: 0
 ```
+---
+
+## Question 3: FPL21 – Missing-Value Cleaning and Group Summary
+
+### Description
+A Python program using Pandas to clean missing values in a dataset. The program converts the Value column into numeric data, replaces missing values (NA) with the mean of the available values in the same category, displays the number of missing values filled, and displays the final average for each category in alphabetical order with two decimal places. The cleaned records are saved in cleaned_data.csv.
+
+### Sample Input/Output 1
+
+**Input:**
+```text
+5
+Fruit 10
+Fruit NA
+Vegetable 20
+Vegetable 30
+Fruit 20
+```
+
+**Output:**
+```text
+Missing values filled: 1
+Category Averages:
+Fruit 15.00
+Vegetable 25.00
+```
+
+### Sample Input/Output 2
+
+**Input:**
+```text
+6
+A 10
+A NA
+A 20
+B NA
+B 40
+B 60
+```
+
+**Output:**
+```text
+Missing values filled: 2
+Category Averages:
+A 15.00
+B 50.00
+```
+
+### Sample Input/Output 3
+
+**Input:**
+```text
+4
+Books 100
+Books 200
+Toys 50
+Toys 70
+```
+
+**Output:**
+```text
+Missing values filled: 0
+Category Averages:
+Books 150.00
+Toys 60.00
+```
+
+### Output File
+The cleaned dataset is saved as `cleaned_data.csv` in the same directory as the Python program.
