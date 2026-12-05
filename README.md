@@ -316,3 +316,76 @@ The cleaned student report is saved as `student_report.csv`.
 
 ### Output File
 The cleaned dataset is saved as `cleaned_data.csv` in the same directory as the Python program.
+
+
+---
+
+## Question 6: FPL24 – Sales Data Analysis and Category Report
+
+### Description
+A Python program using Pandas and Seaborn to analyse sales records. The program calculates revenue for each record using quantity multiplied by unit price, displays total revenue, identifies the product with the highest total revenue, and displays category-wise revenue in alphabetical order. If two products have the same total revenue, the alphabetically first product is selected. The category summary is saved as category_report.csv, and a Seaborn bar chart is saved as category_sales.png. All revenue values are displayed with exactly two decimal places.
+
+### Sample Input/Output 1
+
+**Input:**
+```text
+4
+Laptop Electronics 2 50000
+Phone Electronics 3 20000
+Chair Furniture 5 2000
+Table Furniture 2 5000
+```
+
+**Output:**
+```text
+Total Revenue: 180000.00
+Highest Revenue Product: Laptop 100000.00
+Category-wise Revenue:
+Electronics 160000.00
+Furniture 20000.00
+```
+
+### Sample Input/Output 2
+
+**Input:**
+```text
+4
+Pen Stationery 10 5
+Notebook Stationery 5 20
+Bag Accessories 2 500
+Bottle Accessories 4 100
+```
+
+**Output:**
+```text
+Total Revenue: 1750.00
+Highest Revenue Product: Bag 1000.00
+Category-wise Revenue:
+Accessories 1400.00
+Stationery 350.00
+```
+
+### Sample Input/Output 3
+
+**Input:**
+```text
+4
+Apple Grocery 10 20
+Banana Grocery 5 40
+Milk Dairy 4 50
+Bread Bakery 2 30
+```
+
+**Output:**
+```text
+Total Revenue: 610.00
+Highest Revenue Product: Apple 200.00
+Category-wise Revenue:
+Bakery 60.00
+Dairy 200.00
+Grocery 350.00
+```
+
+### Output Files
+- category_report.csv
+- category_sales.png
