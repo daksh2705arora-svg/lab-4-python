@@ -249,5 +249,70 @@ Highest Sales: North 500.00
 Toys 60.00
 ```
 
+---
+
+## Question 5: FPL23 – Student Performance Analytics
+
+### Description
+A Python program using Pandas to analyse student marks and attendance. The program calculates each student's average, class average, identifies the topper, counts the number of students who pass, and displays the names of students who fail. A student passes only when all three subject marks are at least 40 and attendance is at least 75. All student records, calculated averages, and Pass/Fail results are saved in student_report.csv.
+
+### Sample Input/Output 1
+
+**Input:**
+```text
+4
+Aman 80 85 90 90
+Riya 70 75 80 80
+Karan 30 60 70 85
+Neha 90 90 95 95
+```
+
+**Output:**
+```text
+Class Average: 72.08
+Topper: Neha 91.67
+Students Passed: 3
+Failed Students: Karan
+```
+
+### Sample Input/Output 2
+
+**Input:**
+```text
+3
+Aman 80 80 80 90
+Riya 80 80 80 85
+Karan 60 70 80 75
+```
+
+**Output:**
+```text
+Class Average: 76.67
+Topper: Aman 80.00
+Students Passed: 3
+Failed Students: None
+```
+
+### Sample Input/Output 3
+
+**Input:**
+```text
+3
+Aman 90 80 70 90
+Riya 85 75 65 70
+Karan 60 60 60 80
+```
+
+**Output:**
+```text
+Class Average: 71.67
+Topper: Aman 80.00
+Students Passed: 2
+Failed Students: Riya
+```
+
+### Output File
+The cleaned student report is saved as `student_report.csv`.
+
 ### Output File
 The cleaned dataset is saved as `cleaned_data.csv` in the same directory as the Python program.
