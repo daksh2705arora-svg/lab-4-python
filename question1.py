@@ -7,7 +7,6 @@ arr = np.array(numbers)
 
 print("Maximum:", np.max(arr))
 print("Minimum:", np.min(arr))
-print("Mean:", np.mean(arr))
 
 print("Elements at indices 1, 3, 5, ...:", arr[1::2])
 
