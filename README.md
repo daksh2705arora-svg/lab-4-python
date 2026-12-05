@@ -186,6 +186,66 @@ Toys 70
 Missing values filled: 0
 Category Averages:
 Books 150.00
+
+---
+
+## Question 4: FPL22 – Sales Visualization with Matplotlib and Seaborn
+
+### Description
+A Python program using Pandas, Matplotlib, and Seaborn to create sales visualizations. The program generates a line chart and a bar chart, saves them as sales_line.png and sales_bar.png, and displays total sales and the highest sales label with its value. If multiple labels have the same highest sales, the first label in the input is selected.
+
+### Sample Input/Output 1
+
+**Input:**
+```text
+4
+Jan 100
+Feb 200
+Mar 150
+Apr 300
+```
+
+**Output:**
+```text
+Total Sales: 750.00
+Highest Sales: Apr 300.00
+```
+
+### Sample Input/Output 2
+
+**Input:**
+```text
+3
+A 100.50
+B 200.25
+C 150.75
+```
+
+**Output:**
+```text
+Total Sales: 451.50
+Highest Sales: B 200.25
+```
+
+### Sample Input/Output 3
+
+**Input:**
+```text
+3
+North 500
+South 500
+East 300
+```
+
+**Output:**
+```text
+Total Sales: 1300.00
+Highest Sales: North 500.00
+```
+
+### Output Files
+- sales_line.png
+- sales_bar.png
 Toys 60.00
 ```
 
