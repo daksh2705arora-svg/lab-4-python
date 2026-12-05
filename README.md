@@ -57,8 +57,68 @@ Minimum: 0
 Elements at indices 1, 3, 5, ...: [ 2  6 10]
 Array after adding 5: [ 5  7  9 11 13 15]
 Mean: 5.00
+---
+
+
+---
+
+## Question 2: FPL20 – Pandas Filtering and Sorting
+
+### Description
+A Python program using Pandas to filter student records based on marks and attendance. Students with marks greater than or equal to 60 and attendance greater than or equal to 75 are eligible. The eligible students are sorted by marks in descending order. If marks are equal, names are sorted alphabetically.
+
+### Sample Input/Output 1
+
+**Input:**
+```text
+5
+Aman 85 90
+Rahul 55 80
+Priya 90 95
+Neha 75 70
+Karan 90 85
 ```
 
-### Technologies Used
-- Python
-- NumPy
+**Output:**
+```text
+Eligible Students:
+Priya 90 95
+Karan 90 85
+Aman 85 90
+Total Eligible: 3
+```
+
+### Sample Input/Output 2
+
+**Input:**
+```text
+4
+Riya 60 75
+Aman 70 80
+Neha 55 90
+Karan 80 60
+```
+
+**Output:**
+```text
+Eligible Students:
+Aman 70 80
+Riya 60 75
+Total Eligible: 2
+```
+
+### Sample Input/Output 3
+
+**Input:**
+```text
+3
+Aman 50 60
+Riya 45 70
+Karan 55 50
+```
+
+**Output:**
+```text
+No Eligible Students
+Total Eligible: 0
+```
